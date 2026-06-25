@@ -57,7 +57,7 @@ def search_addresses_nearby(
     latitude: float = Query(..., ge=-90, le=90, description="Search center latitude."),
     longitude: float = Query(..., ge=-180, le=180, description="Search center longitude."),
     radius_km: float = Query(
-        5.0,
+        ...,
         description="Search radius in kilometers.",
     ),
     skip: int = Query(0, ge=0),
