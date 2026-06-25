@@ -21,7 +21,7 @@ cd addressbook
 
 ```bash
 python3 -m venv venv
-source venv/bin/activate
+source venv/bin/activate # For windows: venv\Scripts\Activate.ps1
 ```
 
 ### 3. Install dependencies
@@ -55,8 +55,8 @@ pytest
 ```
 
 Expected output: all tests pass (CRUD endpoints, validation errors, and
-geo-search — including a sanity check that Bangalore-to-Mumbai distance comes
-out to roughly the well-known ~980 km).
+geo-search — including a sanity check that Lucknow-to-Mumbai distance comes
+out to roughly the well-known ~1200 km).
 
 
 ## Features
@@ -69,7 +69,7 @@ out to roughly the well-known ~980 km).
 - **SQLite** persistence via SQLAlchemy ORM
 - **Structured logging** across the request/service layers
 - **Interactive API docs** via FastAPI's built-in Swagger UI (`/docs`) and ReDoc (`/redoc`)
-- **Automated tests** (pytest) covering CRUD, validation, and geo-search logic, including a known-distance sanity check (Bangalore to Mumbai)
+- **Automated tests** (pytest) covering CRUD, validation, and geo-search logic, including a known-distance sanity check (Lucknow to Mumbai)
 
 
 ## How the distance search works
