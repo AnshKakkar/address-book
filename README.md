@@ -13,7 +13,7 @@ addresses within a given radius of a geographic coordinate.
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/AnshKakkar/address-book.git
 cd addressbook
 ```
 

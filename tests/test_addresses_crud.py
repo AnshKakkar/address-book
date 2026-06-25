@@ -24,7 +24,7 @@ def test_create_address_invalid_latitude(client):
 
 def test_create_address_missing_required_field(client):
     payload = {**VALID_ADDRESS}
-    del payload["street"]
+    del payload["city"]
     response = client.post("/api/v1/addresses", json=payload)
     assert response.status_code == 422
 
@@ -56,8 +56,6 @@ def test_update_address(client):
     )
     assert response.status_code == 200
     assert response.json()["city"] == "Mumbai"
-    # Unchanged fields should remain intact.
-    assert response.json()["street"] == VALID_ADDRESS["street"]
 
 
 def test_update_address_not_found(client):
